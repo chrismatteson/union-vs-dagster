@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
+.podcast_data/
+.flyte
+.claude
